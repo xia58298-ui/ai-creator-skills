@@ -1,0 +1,257 @@
+{
+  "count": 36,
+  "skills": [
+    {
+      "id": "copy_control_before_delivery",
+      "name_zh": "文案调控｜发前六问",
+      "title": "Copy Control Before Delivery",
+      "category": "文案与 X",
+      "path": "skills/copy_control_before_delivery/SKILL.md"
+    },
+    {
+      "id": "verify_before_asserting",
+      "name_zh": "发前核实",
+      "title": "Verify Before Asserting",
+      "category": "文案与 X",
+      "path": "skills/verify_before_asserting/SKILL.md"
+    },
+    {
+      "id": "x_news_rewrite_user_voice",
+      "name_zh": "X 新闻改写",
+      "title": "Rewrite News For X In The User Voice",
+      "category": "文案与 X",
+      "path": "skills/x_news_rewrite_user_voice/SKILL.md"
+    },
+    {
+      "id": "x_link_node_fallback",
+      "name_zh": "X 链接读取",
+      "title": "Read Blocked X Links Through a Self-Hosted Node",
+      "category": "文案与 X",
+      "path": "skills/x_link_node_fallback/SKILL.md"
+    },
+    {
+      "id": "grok_x_search",
+      "name_zh": "Grok 搜索",
+      "title": "Grok X Search",
+      "category": "文案与 X",
+      "path": "skills/grok_x_search/SKILL.md"
+    },
+    {
+      "id": "douyin_16skill_control_gate",
+      "name_zh": "16 Skill 总控",
+      "title": "Douyin 16-Skill Control Gate",
+      "category": "抖音",
+      "path": "skills/douyin_16skill_control_gate/SKILL.md"
+    },
+    {
+      "id": "douyin_ai_avatar_positioning",
+      "name_zh": "账号定位",
+      "title": "AI 数字人穿搭账号定位与人群分析",
+      "category": "抖音",
+      "path": "skills/douyin_ai_avatar_positioning/SKILL.md"
+    },
+    {
+      "id": "douyin_ai_avatar_competitor_research",
+      "name_zh": "竞品研究",
+      "title": "AI 数字人穿搭竞品账号研究",
+      "category": "抖音",
+      "path": "skills/douyin_ai_avatar_competitor_research/SKILL.md"
+    },
+    {
+      "id": "douyin_ai_avatar_identity_consistency",
+      "name_zh": "形象一致性",
+      "title": "AI 数字人形象一致性管理",
+      "category": "抖音",
+      "path": "skills/douyin_ai_avatar_identity_consistency/SKILL.md"
+    },
+    {
+      "id": "douyin_ai_avatar_image_generation",
+      "name_zh": "穿搭生图",
+      "title": "AI 数字人穿搭图片生成与视觉设计",
+      "category": "抖音",
+      "path": "skills/douyin_ai_avatar_image_generation/SKILL.md"
+    },
+    {
+      "id": "douyin_script_creation",
+      "name_zh": "脚本创作",
+      "title": "抖音短视频脚本创作",
+      "category": "抖音",
+      "path": "skills/douyin_script_creation/SKILL.md"
+    },
+    {
+      "id": "douyin_storyboard_shooting",
+      "name_zh": "分镜策划",
+      "title": "抖音短视频分镜与拍摄策划",
+      "category": "抖音",
+      "path": "skills/douyin_storyboard_shooting/SKILL.md"
+    },
+    {
+      "id": "douyin_viral_content_analysis",
+      "name_zh": "爆款分析",
+      "title": "抖音爆款内容结构分析",
+      "category": "抖音",
+      "path": "skills/douyin_viral_content_analysis/SKILL.md"
+    },
+    {
+      "id": "douyin_platform_rules_trends",
+      "name_zh": "平台规则",
+      "title": "抖音平台规则与热点研究",
+      "category": "抖音",
+      "path": "skills/douyin_platform_rules_trends/SKILL.md"
+    },
+    {
+      "id": "douyin_ai_avatar_publishing_ops",
+      "name_zh": "发布运营",
+      "title": "AI 数字人穿搭账号发布计划与运营管理",
+      "category": "抖音",
+      "path": "skills/douyin_ai_avatar_publishing_ops/SKILL.md"
+    },
+    {
+      "id": "douyin_data_review",
+      "name_zh": "数据复盘",
+      "title": "抖音短视频数据分析与复盘",
+      "category": "抖音",
+      "path": "skills/douyin_data_review/SKILL.md"
+    },
+    {
+      "id": "douyin_ai_avatar_monetization",
+      "name_zh": "电商变现",
+      "title": "电商转化与商业变现",
+      "category": "抖音",
+      "path": "skills/douyin_ai_avatar_monetization/SKILL.md"
+    },
+    {
+      "id": "douyin_copy_gate",
+      "name_zh": "文案把关",
+      "title": "Douyin Control and Copy Gate",
+      "category": "抖音",
+      "path": "skills/douyin_copy_gate/SKILL.md"
+    },
+    {
+      "id": "xiaohongshu_competitor_analysis",
+      "name_zh": "竞品分析",
+      "title": "Xiaohongshu Competitor Analysis",
+      "category": "小红书",
+      "path": "skills/xiaohongshu_competitor_analysis/SKILL.md"
+    },
+    {
+      "id": "xiaohongshu_data_review",
+      "name_zh": "数据复盘",
+      "title": "Xiaohongshu Data Review",
+      "category": "小红书",
+      "path": "skills/xiaohongshu_data_review/SKILL.md"
+    },
+    {
+      "id": "xiaohongshu_weekly_review",
+      "name_zh": "周复盘",
+      "title": "Xiaohongshu Weekly Review",
+      "category": "小红书",
+      "path": "skills/xiaohongshu_weekly_review/SKILL.md"
+    },
+    {
+      "id": "xiaohongshu_knowledge_base",
+      "name_zh": "知识库",
+      "title": "Xiaohongshu Knowledge Base",
+      "category": "小红书",
+      "path": "skills/xiaohongshu_knowledge_base/SKILL.md"
+    },
+    {
+      "id": "xiaohongshu_ops_lead",
+      "name_zh": "运营统筹",
+      "title": "Xiaohongshu Ops Lead",
+      "category": "小红书",
+      "path": "skills/xiaohongshu_ops_lead/SKILL.md"
+    },
+    {
+      "id": "xiaohongshu_skill_coordination",
+      "name_zh": "协同调度",
+      "title": "Xiaohongshu Skill Coordination",
+      "category": "小红书",
+      "path": "skills/xiaohongshu_skill_coordination/SKILL.md"
+    },
+    {
+      "id": "xiaohongshu_task_tracking",
+      "name_zh": "任务跟踪",
+      "title": "Xiaohongshu Task Tracking",
+      "category": "小红书",
+      "path": "skills/xiaohongshu_task_tracking/SKILL.md"
+    },
+    {
+      "id": "ai_image_prompt_complete_delivery",
+      "name_zh": "生图提示词",
+      "title": "Complete AI Image Prompt Delivery",
+      "category": "图片与视频",
+      "path": "skills/ai_image_prompt_complete_delivery/SKILL.md"
+    },
+    {
+      "id": "ai_short_video_self_check",
+      "name_zh": "视频自检",
+      "title": "AI Short Video Self Check",
+      "category": "图片与视频",
+      "path": "skills/ai_short_video_self_check/SKILL.md"
+    },
+    {
+      "id": "ffmpeg_one_sentence_editing",
+      "name_zh": "一句话剪辑",
+      "title": "FFmpeg One Sentence Editing",
+      "category": "图片与视频",
+      "path": "skills/ffmpeg_one_sentence_editing/SKILL.md"
+    },
+    {
+      "id": "muse_long_video_workflow",
+      "name_zh": "长视频工作流",
+      "title": "Muse Long Video Workflow",
+      "category": "图片与视频",
+      "path": "skills/muse_long_video_workflow/SKILL.md"
+    },
+    {
+      "id": "explainer_video_production",
+      "name_zh": "讲解视频",
+      "title": "Explainer Video Production",
+      "category": "图片与视频",
+      "path": "skills/explainer_video_production/SKILL.md"
+    },
+    {
+      "id": "live_photo_preserve_motion",
+      "name_zh": "实况照片保动",
+      "title": "Preserve Motion In Live Photos",
+      "category": "图片与视频",
+      "path": "skills/live_photo_preserve_motion/SKILL.md"
+    },
+    {
+      "id": "parallel_web_research",
+      "name_zh": "并行搜索",
+      "title": "Parallel Web Research",
+      "category": "工具",
+      "path": "skills/parallel_web_research/SKILL.md"
+    },
+    {
+      "id": "safe_web_extraction",
+      "name_zh": "网页安全提取",
+      "title": "Safe Web Extraction",
+      "category": "工具",
+      "path": "skills/safe_web_extraction/SKILL.md"
+    },
+    {
+      "id": "batch_source_reread",
+      "name_zh": "批量回读",
+      "title": "Re-read The Source Before Each Batch",
+      "category": "工具",
+      "path": "skills/batch_source_reread/SKILL.md"
+    },
+    {
+      "id": "ui_ux_design_intelligence_lite",
+      "name_zh": "界面设计",
+      "title": "UI UX Design Intelligence Lite",
+      "category": "工具",
+      "path": "skills/ui_ux_design_intelligence_lite/SKILL.md"
+    },
+    {
+      "id": "china_life_assistant_safe",
+      "name_zh": "生活助手",
+      "title": "China Life Assistant Safe",
+      "category": "工具",
+      "path": "skills/china_life_assistant_safe/SKILL.md"
+    }
+  ]
+}
